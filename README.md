@@ -3,8 +3,8 @@
 Repositori ini berisi skrip SQL dan dokumentasi praktikum **Pertemuan 12: Manipulasi Data Lanjutan dan Rekap KRS** pada database **`akademik_p10`** menggunakan **MariaDB (XAMPP)** dan **phpMyAdmin**.
 
 ## Tautan Video Demonstrasi (Google Drive)
-- **Video Praktikum Pertemuan 12 (9:16):** [Tonton Video di Google Drive](https://drive.google.com/file/d/ISI_ID_FILE_VIDEO_KAMU/view?usp=sharing)
-  > *Catatan akses: Pastikan pengaturan berbagi di Google Drive disetel ke **Siapa saja yang memiliki link (Anyone with the link) — Pelihat (Viewer)**.*
+- **Video Praktikum Pertemuan 12 (9:16):** [Tonton Video di Google Drive](https://drive.google.com/file/d/1Jwj5Owacfo6RTqEp14hw_PYK_cNnyb4i/view?usp=sharing)
+  
 
 ## Struktur Repositori
 
